@@ -1,0 +1,3 @@
+Artificial Intelligence and Data Science help us understand information and solve problems.
+Python is a useful programming language for data analysis, machine learning, and visualization.
+A word cloud presents frequently used words in an attractive visual format.
