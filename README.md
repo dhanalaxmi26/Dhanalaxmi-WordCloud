@@ -35,3 +35,12 @@ Users can type their own text, create a Word Cloud instantly, and download it as
 
 ## ▶️ How to Run
 1. Install requirements:
+2. Run the app:
+3. Open the link in your browser and start creating!
+
+## 📂 Project Files
+- `app.py` - Main Streamlit App Code
+- `requirements.txt` - Required Libraries
+- `README.md` - Project Documentation
+
+Made with ❤️ by Team WordCloud Creators
